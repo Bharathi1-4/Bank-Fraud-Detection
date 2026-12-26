@@ -1,0 +1,13 @@
+Synthetic data: held-out test results
+Accuracy: 1.000
+Confusion matrix (rows=true, columns=predicted):
+[[354   0]
+ [  0  46]]
+              precision    recall  f1-score   support
+
+      Normal       1.00      1.00      1.00       354
+       Fraud       1.00      1.00      1.00        46
+
+    accuracy                           1.00       400
+   macro avg       1.00      1.00      1.00       400
+weighted avg       1.00      1.00      1.00       400
